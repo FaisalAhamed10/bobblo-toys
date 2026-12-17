@@ -1,0 +1,9 @@
+:HL["/bobblo-toys/_next/static/chunks/27kby58spurr_.css","style"]
+:HL["/bobblo-toys/_next/static/media/0393adb6c4b80dbd-s.p.0zem_9y19rte6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bobblo-toys/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bobblo-toys/_next/static/media/278a9fa4a156c562-s.p.27vw08z6_vw0m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"ollie-octopus","s":[]},"h":131172,"c":"$Q4"}]]
+2:[["children",{"s":"product","h":262216,"c":"$Q3"}]]
+1:[["children",{"s":"(store)","h":262184,"c":"$Q2"}]]
+0:{"b":"vS1TQtBEy5JLpS_6zMasg","t":{"t":{"s":"","h":262232,"c":"$Q1"}}}

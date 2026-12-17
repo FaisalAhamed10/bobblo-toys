@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/bobblo-toys/_next/static/chunks/3kd0gwfm-w7nu.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/bobblo-toys/_next/static/chunks/3pnrfts549_hc.js"
+c:"/bobblo-toys/_next/static/chunks/01v_bfkq5pfw3.js"
+d:"/bobblo-toys/_next/static/chunks/1l5fnvuvuno4y.js"
+e:"/bobblo-toys/_next/static/chunks/42g1ynm86oc06.js"
+f:"/bobblo-toys/_next/static/chunks/0_seh1622u15-.js"
+10:"/bobblo-toys/_next/static/chunks/2uy1_76o58o9p.js"
+11:I[24193,["$4","$b","$c","$d","$e","$f","$10"],"default"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"bg-sky pb-24 pt-36","children":["$","div",null,{"className":"wrap max-w-2xl","children":[["$","h1",null,{"className":"h-xl","children":"Where’s my toy?"}],["$","p",null,{"className":"mb-8 mt-4 text-lg","children":"Type the order number from your confirmation page and the email you used."}],["$","$L11",null,{}]]}]}],[["$","script","script-0",{"src":"/bobblo-toys/_next/static/chunks/2uy1_76o58o9p.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":"track","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(store)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#d9eaff"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Track an order | Bobblo"}],["$","meta","1",{"name":"description","content":"Figures, building blocks, soft toys, learning toys and remote control fun. Spin every toy in 3D before you bring it home."}],["$","meta","2",{"property":"og:title","content":"Track an order | Bobblo"}],["$","meta","3",{"property":"og:description","content":"Figures, building blocks, soft toys, learning toys and remote control fun. Spin every toy in 3D before you bring it home."}],["$","meta","4",{"property":"og:site_name","content":"Bobblo"}],["$","meta","5",{"property":"og:image","content":"https://faisalahamed10.github.io/bobblo-toys/og.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Track an order | Bobblo"}],["$","meta","9",{"name":"twitter:description","content":"Figures, building blocks, soft toys, learning toys and remote control fun. Spin every toy in 3D before you bring it home."}],["$","meta","10",{"name":"twitter:image","content":"https://faisalahamed10.github.io/bobblo-toys/og.jpg"}],["$","link","11",{"rel":"icon","href":"/bobblo-toys/icon.svg?icon.2jakht4r6s95p.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"vS1TQtBEy5JLpS_6zMasg"}
+14:null
+1c:true
+9:300
+9:C
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"
